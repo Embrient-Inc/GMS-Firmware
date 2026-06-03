@@ -5,15 +5,15 @@
       "chipFamily": "ESP32-C3",
       "parts": [
         {
-          "path": "https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/bootloader.bin",
+          "path": "https://corsproxy.io/?https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/bootloader.bin",
           "offset": 4096
         },
         {
-          "path": "https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/partitions.bin",
+          "path": "https://corsproxy.io/?https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/partitions.bin",
           "offset": 32768
         },
         {
-          "path": "https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/firmware.bin",
+          "path": "https://corsproxy.io/?https://github.com/Embrient-Inc/GMS-Firmware/releases/latest/download/firmware.bin",
           "offset": 65536
         }
       ]
