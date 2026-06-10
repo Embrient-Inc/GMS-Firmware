@@ -1,0 +1,5 @@
+{
+  "bootloader": "bootloader.bin",
+  "partitions": "partitions.bin",
+  "firmware": "firmware.bin"
+}
